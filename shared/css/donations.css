@@ -1,6 +1,7 @@
-.donations-card-row {
+.donations-container {
+    display: flex;
+    justify-content: space-between;
     gap: 2em;
-    width: 100%;
 }
 
 .donations-card {
@@ -12,8 +13,6 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 240px;
-    width: 100%;
 }
 
 .donations-card-basic.patreon {
@@ -25,12 +24,20 @@
 }
 
 .donations-card-basic img {
-    max-width: 50%;
-    max-height: 50%;
+    padding: 2em 0em 0em 0em;
+    max-width: 30%;
+    max-height: 30%;
     filter: brightness(0) invert(1);
     display: block;
 }
 
 .donations-card-basic h3 {
     color: #fff;
+}
+
+@media only screen and (max-width: 600px) {
+  .donations-container {
+    flex-direction: column;
+    align-items: center;
+  }
 }
