@@ -49,3 +49,7 @@ function markActiveSection() {
     window.addEventListener('scroll', setActiveSection);
     setActiveSection();
 }
+
+document.addEventListener("DOMContentLoaded", function () {
+    setD3D9Year();
+});
